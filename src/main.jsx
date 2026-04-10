@@ -8,6 +8,8 @@ import MainLayout from './assets/Layout/MainLayout.jsx';
 import Home from './Components/Home.jsx';
 import AddCoffee from './Components/AddCoffee.jsx';
 import UpdateCoffee from './Components/UpdateCoffee.jsx';
+import SignUp from './Components/SignUp.jsx';
+import SignIn from './SignIn.jsx';
 
 
 
@@ -29,6 +31,14 @@ const router = createBrowserRouter([
         path: "/updateCoffee/:id",
         Component: UpdateCoffee,
         loader:({params})=>fetch(`http://localhost:5000/coffees/${params.id}`)
+      },
+      {
+        path:"/signUp",
+        Component:SignUp
+      },
+      {
+        path:"/signIn",
+        Component:SignIn
       }
     ]
   },
